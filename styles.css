@@ -1,0 +1,122 @@
+:root {
+  --green: #1b6b73;
+  --blue: #26456e;
+  --ink: #2b2f33;
+  --paper: #eef1f3;
+  --card: #ffffff;
+  --line: #d5dbe0;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+
+body {
+  margin: 0;
+  font-family: Verdana, Geneva, sans-serif;
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--green);
+  color: #fff;
+}
+.header-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0.9rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+}
+.site-header h1 { margin: 0; font-size: 1.3rem; }
+.site-header nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 1.25rem;
+}
+.site-header nav a {
+  color: #fff;
+  text-decoration: none;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+}
+.site-header nav a:hover,
+.site-header nav a:focus-visible { border-bottom-color: #fff; }
+
+/* Sections */
+main { max-width: 960px; margin: 0 auto; padding: 1.5rem 1.25rem; }
+
+section {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 1.5rem 1.75rem 1.75rem;
+  margin-bottom: 1.75rem;
+}
+section h2 {
+  margin: 0 0 1rem;
+  color: var(--green);
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid var(--green);
+}
+.intro { color: var(--blue); }
+
+/* Table */
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 640px; }
+thead th {
+  background: var(--blue);
+  color: #fff;
+  text-align: left;
+  padding: 0.8rem;
+}
+tbody td {
+  padding: 0.85rem 0.8rem;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+tbody tr:nth-child(even) { background: #f5f7f9; }
+tbody tr:hover { background: #e4edf7; }
+td a { color: var(--green); font-weight: bold; }
+td a:hover, td a:focus-visible { color: var(--blue); }
+
+/* Skills */
+.skills { list-style: none; margin: 0; padding: 0; }
+.skills li {
+  padding: 0.5rem 0 0.5rem 1.75rem;
+  position: relative;
+  border-bottom: 1px solid var(--line);
+}
+.skills li:last-child { border-bottom: 0; }
+.skills li::before {
+  content: "\2713";
+  position: absolute;
+  left: 0.25rem;
+  color: var(--green);
+  font-weight: bold;
+}
+
+/* Footer */
+.site-footer {
+  background: var(--green);
+  color: #fff;
+  text-align: center;
+  padding: 1.25rem;
+  font-size: 0.9rem;
+}
+.site-footer p { margin: 0; }
+
+@media (max-width: 600px) {
+  section { padding: 1.25rem; }
+}
